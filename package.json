@@ -11,6 +11,17 @@
   ],
   "author": "Juan Otálora <juanoa.otalora@gmail.com>",
   "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/juanoa/eslint-plugin-no-backdrop-blur.git"
+  },
+  "bugs": {
+    "url": "https://github.com/juanoa/eslint-plugin-no-backdrop-blur/issues"
+  },
+  "homepage": "https://github.com/juanoa/eslint-plugin-no-backdrop-blur#readme",
+  "files": [
+    "index.js"
+  ],
   "peerDependencies": {
     "eslint": ">=7.0.0"
   },

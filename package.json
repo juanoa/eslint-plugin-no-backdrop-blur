@@ -1,0 +1,20 @@
+{
+  "name": "eslint-plugin-no-backdrop-blur",
+  "version": "0.1.0",
+  "description": "ESLint plugin to disallow Tailwind backdrop-blur classes",
+  "main": "index.js",
+  "keywords": [
+    "eslint",
+    "eslintplugin",
+    "tailwind",
+    "backdrop-blur"
+  ],
+  "author": "Juan Otálora <juanoa.otalora@gmail.com>",
+  "license": "MIT",
+  "peerDependencies": {
+    "eslint": ">=7.0.0"
+  },
+  "devDependencies": {
+    "eslint": "^9.39.2"
+  }
+}
